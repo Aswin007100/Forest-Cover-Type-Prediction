@@ -1,4 +1,4 @@
-[forest_cover_type_prediction_readme.md](https://github.com/user-attachments/files/36380123/forest_cover_type_prediction_readme.md)
+[forest_cover_type_prediction_readme.md]
 # Forest-Cover-Type-Prediction
 ![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange.svg)
